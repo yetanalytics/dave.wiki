@@ -1,1 +1,0 @@
-Please see https://github.com/yetanalytics/dave/wiki/Contributing for info on how to contribute to Project DAVE.
